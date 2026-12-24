@@ -1,0 +1,11 @@
+[package]
+name = "rapiusb-linux"
+version = "0.1.0"
+edition = "2024"
+publish = false
+
+[dependencies]
+libc.workspace = true
+rapiusb-core = { path = "../rapiusb-core" }
+serde.workspace = true
+tokio.workspace = true

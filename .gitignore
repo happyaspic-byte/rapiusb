@@ -1,0 +1,4 @@
+/target/
+/var/
+/web/node_modules/
+/web/dist/

@@ -1,0 +1,12 @@
+[package]
+name = "rapiusb"
+version = "0.1.0"
+edition = "2024"
+publish = false
+
+[dependencies]
+rapiusb-client = { path = "../crates/rapiusb-client" }
+rapiusb-core = { path = "../crates/rapiusb-core" }
+rapiusb-linux = { path = "../crates/rapiusb-linux" }
+rapiusb-server = { path = "../crates/rapiusb-server" }
+tokio.workspace = true
